@@ -62,6 +62,16 @@
   .posts > div{min-width:0}
 
   .research p{max-width:70ch}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0 30px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:34px;line-height:1.1;color:var(--accent)}
+  .stat span{font-size:14px;color:var(--muted)}
+  h3.minor{font-size:16px;margin:24px 0 8px}
+  .pubs{margin:0;padding-left:20px;max-width:70ch}
+  .poster{margin:30px 0 0}
+  .poster img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+  .poster figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+  @media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:640px}
   .contact-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--ink)}
   .contact-card span{display:block;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
@@ -193,7 +203,26 @@
   <section id="research" class="research">
     <div class="wrap">
       <h2>Research</h2>
-      <p>My doctoral project looks at how primary school children learn to make responsible decisions, and which teaching mechanisms help them build that skill. In October 2026 I ran a pilot study in fourth grades at schools in Tashkent, Samarkand and Fergana. In 2026 I published nine papers: seven conference theses and two journal articles.</p>
+      <p>My doctoral project looks at how primary school children learn to make responsible decisions, and which teaching mechanisms help them build that skill. My supervisor is Dr F.E. Bokiyev (PhD).</p>
+      <div class="stats">
+        <div class="stat"><b>9</b><span>papers in 2026</span></div>
+        <div class="stat"><b>3</b><span>regions in the pilot study</span></div>
+        <div class="stat"><b>9</b><span>schools</span></div>
+        <div class="stat"><b>18</b><span>fourth-grade classes</span></div>
+      </div>
+      <h3 class="minor">Publications, 2026</h3>
+      <ul class="pubs">
+        <li>Six papers at national scientific conferences in Uzbekistan</li>
+        <li>One paper at the international conference "Global Perspectives of Art Education at the Crossroads of the Great Silk Road", where I also gave a talk</li>
+        <li>One article in a journal on the list of the Higher Attestation Commission of Uzbekistan</li>
+        <li>One article in a scientific journal</li>
+      </ul>
+      <h3 class="minor">Pilot study, October 2026</h3>
+      <p>I ran the experimental stage of the study with fourth-grade pupils at nine general schools in Tashkent, Samarkand region and Fergana region, collecting data through diagnostic tasks and questionnaires.</p>
+      <figure class="poster">
+        <img src="research-2026.jpg" alt="Summary of my doctoral work in 2026: publications, conferences, certificates and the pilot study in schools" loading="lazy">
+        <figcaption>Summary of my doctoral work in 2026 (in Uzbek)</figcaption>
+      </figure>
     </div>
   </section>
 
